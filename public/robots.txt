@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sterlingconglomerate.com/sitemap.xml

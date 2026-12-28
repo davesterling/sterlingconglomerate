@@ -1,0 +1,49 @@
+@import '@fontsource-variable/instrument-sans/wdth.css';
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Instrument Sans Variable', system-ui, sans-serif;
+  --color-void: #06070b;
+  --color-panel: #0c0e14;
+  --color-line: #1d2029;
+  --color-bone: #f3eee6;
+  --color-ash: #a3a5ad;
+  --color-ember: #ee8e72;
+}
+
+@layer base {
+  html { background: var(--color-void); color: var(--color-ash); scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { color: var(--color-bone); text-wrap: balance; }
+  h1, h2 { font-stretch: 88%; letter-spacing: -0.025em; }
+  p { text-wrap: pretty; }
+  :focus-visible { outline: 2px solid var(--color-ember); outline-offset: 3px; border-radius: 4px; }
+  ::selection { background: var(--color-ember); color: var(--color-void); }
+}
+
+@utility link {
+  color: var(--color-bone);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in oklab, var(--color-bone) 35%, transparent);
+  text-underline-offset: 5px;
+  transition: text-decoration-color .2s;
+  &:hover { text-decoration-color: var(--color-ember); }
+}
+
+@keyframes drift { from { transform: rotate(-3deg) scale(1); } to { transform: rotate(4deg) scale(1.07); } }
+.nebula img { animation: drift 48s ease-in-out infinite alternate; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .nebula img { animation: none; }
+}
+
+@utility btn {
+  display: inline-block;
+  border-radius: 9999px;
+  background: var(--color-bone);
+  color: var(--color-void);
+  padding: .8rem 1.5rem;
+  font-weight: 600;
+  transition: background .2s;
+  &:hover { background: #fff; }
+}
