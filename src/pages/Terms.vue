@@ -2,7 +2,7 @@
   <LegalPage title="Terms of use">
     <p>These terms cover sterlingconglomerate.com, which is owned and operated by Sterling Conglomerate LLC, a New York limited liability company. By using this site you agree to them.</p>
     <h2>Ownership</h2>
-    <p>Sterling Conglomerate LLC owns and operates Digital Firehouse, Intellect United, SterlingCAD, Boot Blazers and DogePay. The text, design, names and logos on this site belong to Sterling Conglomerate LLC or are used with permission. Please ask before reusing them.</p>
+    <p>Sterling Conglomerate LLC owns and operates Digital Firehouse, Intellect United and DogePay. The text, design, names and logos on this site belong to Sterling Conglomerate LLC or are used with permission. Please ask before reusing them.</p>
     <h2>Our products</h2>
     <p>This site describes our businesses in general terms. Each product or service may have its own terms, and those apply when you use it. Nothing on this site is an offer to sell securities or an invitation to invest.</p>
     <h2>Using this site</h2>

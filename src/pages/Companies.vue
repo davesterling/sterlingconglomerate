@@ -1,5 +1,5 @@
 <template>
-  <PageHero title="Our companies" nebula="tide">Every business here is owned and operated by Sterling Conglomerate LLC. Some are live products, one is an engineering studio, and one is still being built.</PageHero>
+  <PageHero title="Our companies" nebula="tide">Every business here is owned and operated by Sterling Conglomerate LLC. Two are live, and one is still being built.</PageHero>
   <div class="mx-auto max-w-7xl px-6 pb-24 lg:px-8">
     <article v-for="b in businesses" :id="b.id" :key="b.id" class="relative isolate grid scroll-mt-8 gap-10 border-t border-line py-20 lg:grid-cols-12 lg:py-28">
       <div class="relative min-h-56 lg:col-span-5">

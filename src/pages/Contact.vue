@@ -19,7 +19,7 @@
 import PageHero from '@/components/PageHero.vue'
 import { company } from '@/data'
 const cards = [
-  { title: 'Company', text: 'General questions, partnerships, SterlingCAD projects and Boot Blazers.', href: `mailto:${company.email}`, label: company.email },
+  { title: 'Company', text: 'General questions, partnerships, Intellect United and DogePay.', href: `mailto:${company.email}`, label: company.email },
   { title: 'Digital Firehouse support', text: 'Help with a department website, an account or the mobile app.', href: `mailto:${company.support}`, label: company.support },
   { title: 'Phone', text: 'Call or text for any of our businesses.', href: company.tel, label: company.phone },
 ]

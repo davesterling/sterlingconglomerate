@@ -9,8 +9,8 @@ import Terms from './pages/Terms.vue'
 import NotFound from './pages/NotFound.vue'
 
 export const routes = [
-  { path: '/', component: Home, meta: { title: 'Sterling Conglomerate LLC | Parent company of Digital Firehouse', description: 'Sterling Conglomerate LLC is a New York company that owns and operates Digital Firehouse, Intellect United, SterlingCAD, Boot Blazers and DogePay.' } },
-  { path: '/companies', component: Companies, meta: { title: 'Our companies | Sterling Conglomerate LLC', description: 'The businesses owned and operated by Sterling Conglomerate LLC, from fire service software to engineering and consumer products.' } },
+  { path: '/', component: Home, meta: { title: 'Sterling Conglomerate LLC | Parent company of Digital Firehouse', description: 'Sterling Conglomerate LLC is a New York software company that owns and operates Digital Firehouse, Intellect United and DogePay.' } },
+  { path: '/companies', component: Companies, meta: { title: 'Our companies | Sterling Conglomerate LLC', description: 'The businesses owned and operated by Sterling Conglomerate LLC, from fire service software to open data and payments.' } },
   { path: '/digital-firehouse', component: DigitalFirehouse, meta: { title: 'Digital Firehouse | Owned by Sterling Conglomerate LLC', description: 'Digital Firehouse is fire department management software owned and operated by Sterling Conglomerate LLC.' } },
   { path: '/about', component: About, meta: { title: 'About | Sterling Conglomerate LLC', description: 'Who runs Sterling Conglomerate LLC, how we work, and our New York company record.' } },
   { path: '/contact', component: Contact, meta: { title: 'Contact | Sterling Conglomerate LLC', description: 'Phone, email and mailing address for Sterling Conglomerate LLC and Digital Firehouse support.' } },

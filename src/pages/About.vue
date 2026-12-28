@@ -1,11 +1,11 @@
 <template>
-  <PageHero title="A small company that makes its own things" nebula="slate">Sterling Conglomerate LLC is based in Weedsport, New York. We design, build and run our own software and products.</PageHero>
+  <PageHero title="A small company that builds its own software" nebula="slate">Sterling Conglomerate LLC is based in Weedsport, New York. We design, build and run every product we own.</PageHero>
 
   <section class="border-t border-line">
     <div class="mx-auto grid max-w-7xl gap-12 px-6 py-24 sm:py-32 lg:grid-cols-2 lg:px-8">
       <h2 class="text-4xl font-semibold sm:text-5xl">From the shop floor to the cloud</h2>
       <div class="space-y-5 text-lg/8">
-        <p>The company was founded in 2021 by Dave Sterling, a software engineer who came up through manufacturing. Before Digital Firehouse, Dave worked with CNC machines, industrial robots and PLCs.</p>
+        <p>The company was founded in 2021 by Dave Sterling, a software engineer who came up through industrial automation. Before Digital Firehouse, Dave programmed robots and production machinery.</p>
         <p>That background still shapes the work. We like software that behaves like good equipment: it's clear how to use, it holds up every day, and someone picks up the phone when it doesn't.</p>
         <p class="font-medium"><a href="https://dave-sterling.com" class="link">dave-sterling.com</a></p>
       </div>
@@ -40,8 +40,8 @@
 import PageHero from '@/components/PageHero.vue'
 import CompanyRecord from '@/components/CompanyRecord.vue'
 const work = [
-  { name: 'Software', text: 'Web platforms, mobile apps and the cloud systems behind them. Digital Firehouse and Intellect United are both built and run in-house.' },
-  { name: 'Engineering', text: 'CAD, production drawings and CNC programming through SterlingCAD, for our own products and custom projects.' },
-  { name: 'Products', text: 'Physical goods such as Boot Blazers, designed and prototyped here before they go to customers.' },
+  { name: 'Platforms and apps', text: 'Web platforms and mobile apps that people use every day. Digital Firehouse is built and run in-house, from the database to the Android app.' },
+  { name: 'Data', text: 'Pipelines that turn raw public records into documented datasets, statistics and APIs. That work is published through Intellect United.' },
+  { name: 'Cloud and automation', text: 'The hosting, email, deployment and notification systems behind our products, all of which we run ourselves.' },
 ]
 </script>
